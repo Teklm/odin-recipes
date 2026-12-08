@@ -1,5 +1,8 @@
 body {
-    background-color: rgb(188, 224, 238);
+    /* background-color: rgb(188, 224, 238); */
+    /* background-color: lemonchiffon; */
+    background-color: lightblue;
+    font-family: 'Brush Script MT', Arial, Helvetica, sans-serif;
 }
 
 /* This class so far seems more or less pointless */
@@ -21,4 +24,67 @@ body {
     border: black;
     border-width: 5px;
     border-style: solid;
+}
+
+.recipe-title, .recipe-header, .recipe-section {
+    margin-left: 5px;
+    margin-right: 5px;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    border: rgb(255, 130, 160) dashed 3px;
+}
+
+.recipe-title {
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    /* height: 64px; */
+    height: fit-content;
+    width: fit-content;
+    padding: 12px 24px 12px 24px;
+    background-color: lemonchiffon;
+}
+
+.recipe-header {
+    box-sizing: border-box;
+    height: 64px;
+    /* margin: 20px 5px; */
+    margin-top: 20px;
+    margin-bottom: 0;
+    padding: 16px;
+    border-bottom: none;
+    /* background-color: lemonchiffon; */
+    /* background-color: rgb(188, 224, 238); */
+    background-color: peachpuff;
+}
+
+.recipe-section {
+    box-sizing: border-box;
+    /* margin: 20px 5px; */
+    margin-top: 0;
+    margin-bottom: 20px;
+    /* padding: 0 0 0 10px; */
+    padding: 0px 10px;
+    /* border-top: 0; */
+    /* background-color: peachpuff; */
+    background-color: lemonchiffon;
+}
+
+.recipe-image {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.link-button {
+    box-sizing: border-box;
+    display: inline-block;
+    border: tan solid 5px;
+    background-color: peachpuff;
+    color: rgb(64, 16, 16);
+    font-weight: bold;
+    padding: 8px;
+    font-size: 16px;
 }
